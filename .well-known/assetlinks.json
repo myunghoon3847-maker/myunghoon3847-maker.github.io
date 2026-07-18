@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hooncompany.hoonnote",
+      "sha256_cert_fingerprints": [
+        "8C:CD:1E:25:AC:A6:20:90:5A:CC:2C:E4:CF:C1:DE:19:7F:A7:13:A0:B6:E1:39:27:3B:1D:5E:F4:EF:0C:F3:40"
+      ]
+    }
+  }
+]
